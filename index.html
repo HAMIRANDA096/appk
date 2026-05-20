@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AeroMaint IA</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <div class="particles"></div>
+
+  <header>
+    <h1>AeroMaint IA</h1>
+    <p>Plataforma inteligente para técnicos, mecánicos e ingenieros aeronáuticos.</p>
+  </header>
+
+  <main class="container">
+    <label>Modelo de aeronave</label>
+    <input type="text" id="aeronave" placeholder="Ej: Boeing 737 / Airbus A320">
+
+    <label>Sistema ATA</label>
+    <select id="sistema">
+      <option value="motor">ATA 71-80 | Motor</option>
+      <option value="electrico">ATA 24 | Eléctrico</option>
+      <option value="hidraulico">ATA 29 | Hidráulico</option>
+      <option value="combustible">ATA 28 | Combustible</option>
+      <option value="tren">ATA 32 | Tren de aterrizaje</option>
+      <option value="avionica">ATA 23/34 | Aviónica</option>
+      <option value="controles">ATA 27 | Controles de vuelo</option>
+    </select>
+
+    <label>Describe el inconveniente</label>
+    <textarea id="problema" placeholder="Ejemplo: Vibración anormal durante ascenso..."></textarea>
+
+    <button onclick="diagnosticar()">Analizar inconveniente</button>
+
+    <section id="resultado" class="resultado">
+      <div class="card">
+        <h3>Sistema afectado</h3>
+        <p id="resSistema"></p>
+      </div>
+
+      <div class="card">
+        <h3>Nivel de criticidad</h3>
+        <p id="resRiesgo"></p>
+      </div>
+
+      <div class="card">
+        <h3>Posibles causas</h3>
+        <p id="resCausas"></p>
+      </div>
+
+      <div class="card">
+        <h3>Manuales sugeridos</h3>
+        <p id="resManuales"></p>
+      </div>
+
+      <div class="card">
+        <h3>Acciones recomendadas</h3>
+        <p id="resAcciones"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    ⚠️ Herramienta de apoyo técnico. Confirmar siempre con AMM, IPC, SRM, TSM/FIM, MEL, SB y documentación oficial.
+    <small>© 2026 AeroMaint IA Diseñado y desarrollado Armando Miranda .Todos los derechos reservados. </small>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
